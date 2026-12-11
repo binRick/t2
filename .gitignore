@@ -1,0 +1,8 @@
+cores/*.dylib
+roms/
+states/
+tapes/
+renders/
+__pycache__/
+.venv/
+.pytest_cache/
