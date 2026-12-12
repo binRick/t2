@@ -16,6 +16,8 @@ video and vertical Shorts, with each model's reason beside the game.
 | [Sonnet guarded. Haiku hunted.](https://youtu.be/g41uPIVkBsw) | Short: the co-op game's last 260 decisions |
 | [**Claude Haiku and Claude Sonnet play a full game of T2**](https://youtu.be/yKhMagSmIa4) | co-op with no cap, 812 decisions until both were out: Sonnet 201,500, Haiku 89,250 |
 | [Sonnet scored double. Haiku outlived it.](https://youtu.be/j59CMvd2q6Q) | Short: the full game's last 260 decisions; Sonnet goes down at #764 |
+| [**Claude Opus and Claude Sonnet play a full game of T2**](https://youtu.be/mmej7Qs31ok) | co-op with no cap, 1,550 decisions: Sonnet 466,200 and outlasted Opus, 203,300 |
+| [Claude Opus at 1% energy still grabbed the bonus](https://youtu.be/ytrCzw4nSoc) | Short: decisions 1000-1259; Opus takes a 100,000 bonus at 1% energy, goes down at #1113 |
 
 Results and notes: [`docs/PLAN.md`](docs/PLAN.md).
 
