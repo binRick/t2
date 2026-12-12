@@ -14,6 +14,8 @@ video and vertical Shorts, with each model's reason beside the game.
 | [**Claude Haiku and Claude Sonnet play T2 together**](https://youtu.be/jEL5ICQ6A9Q) | co-op, 400 decisions: Sonnet guarded, Haiku hunted; both survived |
 | [Can Claude Haiku survive Judgment Day?](https://youtu.be/c6gOHejmEMA) | Short: solo, 57 s, 17,200 points; no rocket until it was nearly dead |
 | [Sonnet guarded. Haiku hunted.](https://youtu.be/g41uPIVkBsw) | Short: the co-op game's last 260 decisions |
+| [**Claude Haiku and Claude Sonnet play a full game of T2**](https://youtu.be/yKhMagSmIa4) | co-op with no cap, 812 decisions until both were out: Sonnet 201,500, Haiku 89,250 |
+| [Sonnet scored double. Haiku outlived it.](https://youtu.be/j59CMvd2q6Q) | Short: the full game's last 260 decisions; Sonnet goes down at #764 |
 
 Results and notes: [`docs/PLAN.md`](docs/PLAN.md).
 
